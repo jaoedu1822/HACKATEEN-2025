@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link type="text/css" rel="stylesheet" href="inicio_style.css">
+    <title>Início - GreenBox</title>
+</head>
+<body>
+    <header>
+        <div id="cabecalho">
+            <a><img src="Fotos/Logo/Logo.png"></a>
+            <a><p id="GreenBox"><strong>GreenBox</strong></p></a>
+
+            <nav>
+                <a href="#fundoStarter">Produto</a>
+                <p>|</p>
+                <a href="#solucao">Como funciona</a>
+                <p>|</p>
+                <a href="#planosAssinatura">Planos</a>
+                <p>|</p>
+                <a href="#comunidadeGreenBox">Comunidade</a>
+            </nav>
+
+            <div id="botaoNav">
+                <a>Começar Agora</a>
+            </div>
+        </div>
+    </header>
+
+
+    <div id="container">
+        <div id="bloco1">
+            <h1 style="color: rgb(3, 0, 46);">Cultive alimentos</h1>
+            <h1 style="color: #20b95d">Frescos em casa</h1>
+
+            <p id="txt_bloco1">Transforme qualquer espaço em uma horta inteligente. Cultive temperos, verduras e hortaliças frescas com tecnologia
+               automatizada e o mínimo esforço.</p>
+            
+            <div style="display: flex;">   
+                <div id="botao1"><p><strong>Começar Agora →</strong></p></div>
+             
+                <div id="botao2"><p><strong>▶ Ver Demonstração</strong></p></div>
+            </div>
+            
+        
+        </div>
+
+            
+
+        <div id="bloco2">
+
+            <h1>Demonstração</h1>
+            <div id="fundoDemo">
+                <p>Alface</p>
+            </div>
+
+            <div class="mostrarDados">
+                <p>Umidade do solo</p>
+
+                <div style="display: flex;">
+                    <div id="barra1">
+                        <div id="carregada1"></div>
+                    </div>
+                <h3 id="porcentagem1" style="margin-right: 1vw;">0%</h3>
+                </div>
+                
+            </div>
+
+            <div class="mostrarDados">
+                <p>Luz solar</p>
+
+                <div style="display: flex;">
+                    <div id="barra2">
+                    <div id="carregada2"></div>
+                    </div>
+                    <h3 id="porcentagem2" style="margin-right: 1vw;">0%</h3>
+                </div>  
+            </div>
+            
+            <div class="mostrarDados">
+                <p>Temperatura</p>
+                    <h3 id="temperatura" style="margin-right: 1vw;">°C</h3>
+                </div>  
+            </div>
+
+            <script src="grafico.js"></script>            
+
+        </div>        
+
+    </div>
+
+
+    <h1 id="titulo">O Problema que Resolvemos</h1>
+    <p id="subtitulo">Identificamos os principais obstáculos que impedem as pessoas de cultivar alimentos <br> frescos em casa.</p>
+
+    <div id="problemas">
+        <div class="containerProblemas">
+            <div class="circuloProblemas"><img src="Fotos/Icones/Relogio.png" alt="Relógio" class="iconesProblemas"></div>
+            <p class="problema">Falta de tempo</p>
+            <p class="txtProblema">Pessoas querem comer saudável, mas não têm tempo para cultivar alimentos.</p>
+        </div>
+
+
+        <div class="containerProblemas">
+            <div class="circuloProblemas"><img src="Fotos/Icones/Casa.png" alt="Casa" class="iconesProblemas"></div>
+            <p class="problema">Falta de Espaço</p>
+            <p class="txtProblema">Apartamentos e casas pequenas limitam o cultivo doméstico tradicional.</p>
+        </div>
+
+
+        <div class="containerProblemas">
+            <div class="circuloProblemas"><img src="Fotos/Icones/Seta.png" alt="Casa" class="iconesProblemas"></div>
+            <p class="problema">Custos Elevados</p>
+            <p class="txtProblema">Alimentos frescos têm ficado caros devido ao transporte e logística.</p>
+        </div>
+    </div>
+
+
+    <div class="fundoCinza" style="    display: flex;flex-direction: column;align-items: center;">
+        <h1 style="margin-top: 5vh; font-size: 2vw;">Nossa Solução Inteligente</h1>
+        <p id="solucao">Kits modulares automatizados que permitem cultivar temperos, verduras e hortaliças <br> frescas em casa, com o mínimo esforço.</p>
+
+        <div style="display: flex;">
+            <div style="margin-top: 20vh;">
+                <div style="display: flex;">
+                    <div class="iconesSolucoes"><img src="Fotos/Icones/Celular.png" alt="Celular" class="fotoIcone"></div>
+                    <div style="margin-left: 1vw;"><p class="solucoes">App inteligente</p> <p class="txtSolucoes">Conectado ao kit, mostrando quando regar, colher e como cuidar <br>das plantas.</p></div>
+                </div>
+
+                <div style="display: flex; margin-top: 4vh;">
+                    <div class="iconesSolucoes"><img src="Fotos/Icones/Raio.png" alt="Raio" class="fotoIcone"></div>
+                    <div style="margin-left: 1vw;"><p class="solucoes">Sensores Automáticos</p> <p class="txtSolucoes">Umidade, luz e temperatura monitoradas para crescimento otimizado.</p></div>
+                </div>
+
+                <div style="display: flex; margin-top: 4vh;">
+                    <div class="iconesSolucoes"><img src="Fotos/Icones/Caixa.png" alt="Caixa" class="fotoIcone"></div>
+                    <div style="margin-left: 1vw;"><p class="solucoes">Assinatura Mensal</p> <p class="txtSolucoes">Entrega de sementes, cápsulas nutritivas e suporte técnico.
+                    </p></div>
+                </div>
+
+                <div style="display: flex; margin-top: 4vh;">
+                    <div class="iconesSolucoes"><img src="Fotos/Icones/Pessoas.png" alt="Pessoas" class="fotoIcone"></div>
+                    <div style="margin-left: 1vw;"><p class="solucoes">Comunidade Ativa</p> <p class="txtSolucoes">Compartilhe receitas, dicas e troque mudas com outros usuários.
+                    </p></div>
+                </div>
+            </div>
+
+            <div id="fundoExemplo">
+                <div id="fundoVerde">
+                    <p style="font-size: 2vw; font-weight: 900; margin-top: 3vh; text-align: center;">Kit GreenBox</p>
+                    <div style="display: flex; justify-content: space-evenly; margin-top: 2vh; margin-bottom: 2vh;">
+                        <div class="quadradoPlantas">
+                            <div style="width: 3vw; height: 3vw; background-color: rgb(43, 182, 43); border-radius: 999px; margin-top: 1vh;"></div>
+                            <p class="nomePlantas">Manjericão</p>
+                            <p style="font-size: 0.7vw; color: #20b95d;">Pronto em 3 dias</p>
+                        </div>
+
+                        <div class="quadradoPlantas">
+                            <div style="width: 3vw; height: 3vw; background-color: rgb(226, 97, 64); border-radius: 999px; margin-top: 1vh;"></div>
+                            <p class="nomePlantas">Tomate Cereja</p>
+                            <p style="font-size: 0.7vw; color: #ff8800;">Crescendo</p>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; justify-content: space-evenly;">
+                        <div class="quadradoPlantas">
+                            <div style="width: 3vw; height: 3vw; background-color: rgb(195, 0, 255); border-radius: 999px; margin-top: 1vh;"></div>
+                            <p class="nomePlantas">Alface</p>
+                            <p style="font-size: 0.7vw; color: #003cff;">Plantado hoje</p>
+                        </div>
+
+                        <div class="quadradoPlantas">
+                            <div style="width: 3vw; height: 3vw; background-color: rgb(255, 217, 0); border-radius: 999px; margin-top: 1vh;"></div>
+                            <p class="nomePlantas">Pimenta</p>
+                            <p style="font-size: 0.7vw; color: #dba100;">Florescendo</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="fundo1"><p>Manjericão pronto para colher!</p></div>
+
+                <div id="fundo2"><p>Hora de regar o tomate cereja</p></div>
+
+                <div id="fundo3"><p>Ajustando iluminação automática</p></div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <div style="width: 100%; text-align: center; margin-top: 10vh;">
+        <h1 style="font-size: 2vw;">Escolha Seu Kit GreenBox</h1>
+        <p style="font-size: 1.3vw; color: rgb(83, 83, 83); margin-top: 3vh; margin-bottom: 10vh;">Diferentes tamanhos e funcionalidades para atender suas necessidades de cultivo <br> doméstico.</p>
+    </div>
+    
+
+    <div style="display: flex; justify-content: space-evenly;">
+        <div class="cartao">
+            <div id="fundoStarter">
+                <div id="bolaVerde"></div>                    
+                <p>GreenBox Starter</p>
+            </div>
+
+            <div class="preco">R$ 299</div>
+            <div class="pagamentoUnico">Pagamento único</div>
+
+            <div class="vantagem">
+                <div style="display: flex; margin-top: 4vh;"><p style="color: green; margin-left: 1vw; margin-right: 0.5vw;">✔ </p><p> 4 espaços para plantas</p></div>
+                <div style="display: flex; margin-top: 2vh;"><p style="color: green; margin-left: 1vw; margin-right: 0.5vw;">✔ </p><p>Sensores básicos</p></div>
+                <div style="display: flex; margin-top: 2vh;"><p style="color: green; margin-left: 1vw; margin-right: 0.5vw;">✔ </p><p>App móvel</p></div>
+                <div style="display: flex; margin-top: 2vh;"><p style="color: green; margin-left: 1vw; margin-right: 0.5vw;">✔ </p><p>1 mês de sementes grátis</p></div>
+            </div>
+
+            <div class="comprarAgora">Comprar Agora</div>
+
+        </div>
+
+        <div id="maisVendido">
+            <div id="iconeMaisVendido">★ Mais Popular</div>
+
+            <div id="fundoPro">
+                <div id="bolaAzul"></div>                    
+                <p>GreenBox Pro</p>
+            </div>
+
+            <div class="preco">R$ 599</div>
+            <div class="pagamentoUnico">Pagamento único</div>
+
+            <div class="vantagem">
+                <div style="display: flex; margin-top: 4vh;"><p style="color: green; margin-left: 1vw; margin-right: 0.5vw;">✔ </p><p>8 espaços para plantas</p></div>
+                <div style="display: flex; margin-top: 2vh;"><p style="color: green; margin-left: 1vw; margin-right: 0.5vw;">✔ </p><p>Sensores avançados</p></div>
+                <div style="display: flex; margin-top: 2vh;"><p style="color: green; margin-left: 1vw; margin-right: 0.5vw;">✔ </p><p>Controle automático</p></div>
+                <div style="display: flex; margin-top: 2vh;"><p style="color: green; margin-left: 1vw; margin-right: 0.5vw;">✔ </p><p>App móvel premium</p></div>
+                <div style="display: flex; margin-top: 2vh;"><p style="color: green; margin-left: 1vw; margin-right: 0.5vw;">✔ </p><p>3 meses de sementes grátis</p></div>
+                <div style="display: flex; margin-top: 2vh;"><p style="color: green; margin-left: 1vw; margin-right: 0.5vw;">✔ </p><p>Suporte prioritário</p></div>
+            </div>
+
+            <div class="comprarAgora2">Comprar Agora</div>
+
+        </div>
+
+        <div class="cartao">
+                <div id="fundoFamily">
+                    <div id="bolaRoxa"></div>                    
+                    <p>GreenBox Family</p>
+                </div>
+
+            <div class="preco">R$ 899</div>
+            <div class="pagamentoUnico">Pagamento único</div>
+
+            <div class="vantagem">
+                <div style="display: flex; margin-top: 4vh;"><p style="color: green; margin-left: 1vw; margin-right: 0.5vw;">✔ </p><p>12 espaços para plantas</p></div>
+                <div style="display: flex; margin-top: 2vh;"><p style="color: green; margin-left: 1vw; margin-right: 0.5vw;">✔ </p><p>IA para otimização</p></div>
+                <div style="display: flex; margin-top: 2vh;"><p style="color: green; margin-left: 1vw; margin-right: 0.5vw;">✔ </p><p>Múltiplos ambientes</p></div>
+                <div style="display: flex; margin-top: 2vh;"><p style="color: green; margin-left: 1vw; margin-right: 0.5vw;">✔ </p><p>App com receitas</p></div>
+                <div style="display: flex; margin-top: 2vh;"><p style="color: green; margin-left: 1vw; margin-right: 0.5vw;">✔ </p><p>6 meses de sementes grátis</p></div>
+                <div style="display: flex; margin-top: 2vh;"><p style="color: green; margin-left: 1vw; margin-right: 0.5vw;">✔ </p><p>Consultoria especializada</p></div>
+            </div> 
+            
+            <div class="comprarAgora">Comprar Agora</div>
+        </div>
+    </div>
+
+    <div class="fundoCinza" style="padding: 0.1px;">
+        <h1 id="planosAssinatura">Planos de Assinatura</h1>
+        <p style="font-size: 1.3vw; color: rgb(83, 83, 83); margin-top: 3vh; margin-bottom: 10vh; text-align: center;">Mantenha sua horta sempre produtiva com entregas regulares de sementes, nutrientes <br> e suporte especializado.</p>
+
+        <div style="display: flex; justify-content: space-evenly;">            
+                <div class="cartaoAssinaturaBas">
+                    <div class="tipo">Básico</div>
+                    <div class="descricao">Ideal para iniciantes</div>
+                    <div style="display: flex; align-items: end; margin-top: 5vh;">
+                        <div class="precoA">R$ 29</div><div class="Pmes">/mês</div>
+                    </div>
+                    <div style="width: 100%; display: flex; flex-direction: column;"> 
+                        <div style="display: flex; align-items: center; margin-top: 3vh;"><div class="topicoVerde"></div><div style="font-size: 1vw;">3 variedades de sementes/mês</div></div>
+                        <div style="display: flex; align-items: center; margin-top: 2vh;"><div class="topicoVerde"></div><div style="font-size: 1vw;">Cápsulas nutritivas básicas</div></div>
+                        <div style="display: flex; align-items: center; margin-top: 2vh;"><div class="topicoVerde"></div><div style="font-size: 1vw;">Suporte por email</div></div>
+                        <div style="display: flex; align-items: center; margin-top: 2vh; margin-bottom: 3vh;"><div class="topicoVerde"></div><div style="font-size: 1vw;">Dicas de cultivo no app</div></div>
+                    </div> 
+                    
+                    <div class="comprarAgora">Assinar Agora</div>
+                </div>       
+                
+            <div class="cartaoAssinaturaPre">
+                <div style="margin-top: 1vh; width: 7vw; height: 3vh; background-color: #20b95d; display: flex; justify-content: center; align-items: center; color: white;border-radius: 999px; font-size: 0.8vw;">Recomendado</div>
+                <div style="font-size: 2vw;font-weight: 900;margin-top: 1vh;">Premium</div>
+                <div class="descricao">Para cultivadores ativos</div>
+                <div style="display: flex; align-items: end; margin-top: 5vh;">
+                    <div class="precoA">R$ 49</div><div class="Pmes">/mês</div>
+                </div>
+                <div style="width: 100%; display: flex; flex-direction: column;"> 
+                    <div style="display: flex; align-items: center; margin-top: 3vh;"><div class="topicoVerde"></div><div style="font-size: 1vw;">5 variedades de sementes/mês</div></div>
+                    <div style="display: flex; align-items: center; margin-top: 2vh;"><div class="topicoVerde"></div><div style="font-size: 1vw;">Cápsulas nutritivas premium</div></div>
+                    <div style="display: flex; align-items: center; margin-top: 2vh;"><div class="topicoVerde"></div><div style="font-size: 1vw;">Suporte prioritário</div></div>
+                    <div style="display: flex; align-items: center; margin-top: 2vh;"><div class="topicoVerde"></div><div style="font-size: 1vw;">Receitas personalizadas</div></div>
+                    <div style="display: flex; align-items: center; margin-top: 2vh; margin-bottom: 3vh;"><div class="topicoVerde"></div><div style="font-size: 1vw;">Troca de mudas grátis</div></div>
+                </div> 
+                
+                <div class="comprarAgora2">Assinar Agora</div>
+                </div>   
+
+
+                    <div class="cartaoAssinaturaFam">
+                        <div class="tipo">Família</div>
+                        <div class="descricao">Para famílias grandes</div>
+                        <div style="display: flex; align-items: end; margin-top: 5vh;">
+                            <div class="precoA">R$ 79</div><div class="Pmes">/mês</div>
+                        </div>
+                        <div style="width: 100%; display: flex; flex-direction: column;"> 
+                            <div style="display: flex; align-items: center; margin-top: 3vh;"><div class="topicoVerde"></div><div style="font-size: 1vw;">8 variedades de sementes/mês</div></div>
+                            <div style="display: flex; align-items: center; margin-top: 2vh;"><div class="topicoVerde"></div><div style="font-size: 1vw;">Cápsulas nutritivas premium+</div></div>
+                            <div style="display: flex; align-items: center; margin-top: 2vh;"><div class="topicoVerde"></div><div style="font-size: 1vw;">Suporte 24/7</div></div>
+                            <div style="display: flex; align-items: center; margin-top: 2vh;"><div class="topicoVerde"></div><div style="font-size: 1vw;">Consultoria especializada</div></div>
+                            <div style="display: flex; align-items: center; margin-top: 2vh;"><div class="topicoVerde"></div><div style="font-size: 1vw;">Planejamento de safra</div></div>
+                            <div style="display: flex; align-items: center; margin-top: 2vh; margin-bottom: 3vh;"><div class="topicoVerde"></div><div style="font-size: 1vw;">Eventos exclusivos</div></div>
+                        </div> 
+
+                        <div class="comprarAgora">Assinar Agora</div>
+                </div>   
+            </div>  
+            
+            <div style="display: flex; justify-content: center;">
+                <div class="retangulo">
+                    <div class="circuloIcones"><img src="Fotos/Icones/Caixa.png" alt="Caixa" class="iconesAssinatura"></div>
+                    <div class="retanguloTitulo">Entrega Mensal</div>
+                    <div class="retanguloSubtitulo">Receba sementes e insumos frescos todo <br> mês na sua porta</div>
+                </div>
+
+
+                <div class="retangulo">                    
+                    <div class="circuloIcones"><img src="Fotos/Icones/Caminhao.png" alt="Caminhão" class="iconesAssinatura"></div>
+                    <div class="retanguloTitulo">Frete Grátis</div>
+                    <div class="retanguloSubtitulo">Entregamos em todo Brasil sem custo <br> adicional</div>                    
+                </div>
+
+
+                <div class="retangulo">
+                    <div class="circuloIcones"><img src="Fotos/Icones/Fone.png" alt="Fone" class="iconesAssinatura"></div>
+                    <div class="retanguloTitulo">Suporte Especializado</div>
+                    <div class="retanguloSubtitulo">Nossa equipe de agrónomos está sempre <br> disponível</div>         
+                </div>
+            </div>
+
+    </div>
+
+
+    <h1 id="comunidadeGreenBox">Comunidade GreenBox</h1>
+    <p style="text-align: center; font-size: 1.2vw; color: rgb(83, 83, 83); margin-top: 3vh;">Diversas fontes de receita que se complementam para um negócio sustentável e <br> escalável.</p>
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!--      A PARTIR DAQUI CHAT GPT        -->
+          
+
+    <div class="comunidade-container">
+  <!-- FEED -->
+  <div class="feed">
+    <!-- Post 1 -->
+    <div class="post">
+      <div class="post-header">
+        <div class="avatar">M</div>
+        <div>
+          <span class="username">Maria Silva</span> · <span class="time">2h atrás</span>
+        </div>
+      </div>
+      <p>Primeira colheita de manjericão! 🌿 O kit GreenBox é incrível, as folhas estão enormes e cheirosas.</p>
+      <div class="post-image"></div>
+      <div class="post-footer">
+        <span>❤️ 24</span>
+        <span>💬 8</span>
+        <span>🔗 Compartilhar</span>
+      </div>
+    </div>
+
+    <!-- Post 2 -->
+    <div class="post">
+      <div class="post-header">
+        <div class="avatar">J</div>
+        <div>
+          <span class="username">João Santos</span> · <span class="time">5h atrás</span>
+        </div>
+      </div>
+      <p>Dica: regar os tomates cereja sempre pela manhã tem dado ótimos resultados! Quem mais testou isso?</p>
+      <div class="post-footer">
+        <span>❤️ 15</span>
+        <span>💬 12</span>
+        <span>🔗 Compartilhar</span>
+      </div>
+    </div>
+
+    <!-- Post 3 -->
+    <div class="post">
+      <div class="post-header">
+        <div class="avatar">A</div>
+        <div>
+          <span class="username">Ana Costa</span> · <span class="time">1 dia atrás</span>
+        </div>
+      </div>
+      <p>Receita: Pesto caseiro com manjericão da minha horta! Ingredientes nos comentários 👇</p>
+      <div class="post-image"></div>
+      <div class="post-footer">
+        <span>❤️ 20</span>
+        <span>💬 5</span>
+        <span>🔗 Compartilhar</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <div class="card">
+      <h3>Suas Conquistas</h3>
+      <p>🏆 Primeira Colheita<br><small>Parabéns pela sua primeira colheita!</small></p>
+      <p>👥 Membro da Comunidade<br><small>Bem-vindo à família GreenBox</small></p>
+      <p>📷 Fotógrafo Verde<br><small>Compartilhou 10 fotos das plantas</small></p>
+    </div>
+
+    <div class="card">
+      <h3>Estatísticas</h3>
+      <p> Plantas Cultivadas: <b>12</b></p>
+      <p style="margin-top: 5px;"> Colheitas Realizadas: <b>8</b></p>
+      <p style="margin-top: 5px;"> Dias Consecutivos: <b>23</b></p>
+      <p style="margin-top: 5px;"> Pontos Acumulados: <b>1.240</b></p>
+    </div>
+
+    <div class="card dica">
+      <h3>💡 Dica do Dia</h3>
+      <p>Para manjericão mais aromático, belisque as flores antes que desabrochem. Isso concentra a energia nas folhas!</p>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="fundoCinza" style="padding: 0.1px; margin-top: 15vh;">
+    <section class="modelo-negocio">
+      <h2 style="font-size: 2vw; margin-top: 5vh;">Modelo de Negócio</h2>
+      <p style="font-size: 1.2vw;">Diversas fontes de receita que se complementam para um negócio sustentável e <br> escalável.</p>
+
+      <div class="cards-linha">
+        <div class="card-negocio verde">
+          <h3>Venda de Kits</h3>
+          <p>Hardware inteligente de cultivo doméstico</p>
+          <strong>R$ 299 - R$ 899</strong>
+        </div>
+
+        <div class="card-negocio azul">
+          <h3>Assinatura Recorrente</h3>
+          <p>Insumos mensais e suporte técnico</p>
+          <strong>R$ 29 - R$ 79/mês</strong>
+        </div>
+
+        <div class="card-negocio roxo">
+          <h3>Mercado Corporativo</h3>
+          <p>Soluções para restaurantes e empresas</p>
+          <strong>R$ 2.000 - R$ 10.000</strong>
+        </div>
+
+        <div class="card-negocio laranja">
+          <h3>Educação</h3>
+          <p>Programas para escolas e universidades</p>
+          <strong>R$ 500 - R$ 5.000</strong>
+        </div>
+      </div>
+
+      <div class="cards-linha">
+        <div class="card-info">
+          <h3>Sustentabilidade</h3>
+          <ul>
+            <li>Reduz desperdício de alimentos</li>
+            <li>Diminui transporte e embalagens</li>
+            <li>Cultivo orgânico sem pesticidas</li>
+            <li>Economia de água com sensores</li>
+          </ul>
+        </div>
+
+        <div class="card-info">
+          <h3>Tecnologia Avançada</h3>
+          <ul>
+            <li>IA para otimização do crescimento</li>
+            <li>App gamificado e intuitivo</li>
+            <li>Sensores IoT para automação</li>
+            <li>Análise de dados para melhoria</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+</div>
+
+<!-- Seção Mercado em Expansão -->
+<section class="mercado-expansao" style="margin-bottom: 20vh;">
+  <div class="expansao-card">
+    <div>
+      <h3>R$ 15B</h3>
+      <p>Mercado de orgânicos no Brasil</p>
+    </div>
+    <div>
+      <h3>23%</h3>
+      <p>Crescimento anual do setor</p>
+    </div>
+    <div>
+      <h3>76%</h3>
+      <p>Dos brasileiros querem comer mais saudável</p>
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div style="display: flex; margin: 2vw;">
+    <img src="Fotos/Logo/Logo.png" alt="Logotipo">
+    <h1>GreenBox</h1>
+  </div>
+  <p id="Fim">Transformando a forma como as pessoas cultivam alimentos em casa. Tecnologia inteligente para uma vida mais sustentável e saudável.</p>
+  <div class="footer-info">
+  <div class="footer-info">
+  <div class="footer-column">
+    <div class="Contatos">
+      <div class="linha-contato">
+        <img src="Fotos/Icones/email.png" alt="Email">
+        <p><strong>Email: contato@greenbox.com.br</strong></p>
+      </div>
+      <div class="linha-contato">
+        <img src="Fotos/Icones/localização.png" alt="Localização">
+        <p><strong>São Paulo, SP - Brasil</strong></p>
+      </div>
+      <div class="linha-contato">
+        <img src="Fotos/Icones/telefone.png" alt="Telefone">
+        <p><strong>(11) 9999-9999</strong></p>
+      </div>
+    </div>
+</div>
+</div>
+<br>
+<br>
+<br>
+<div class="footer-column">
+     <div id="Linhas">
+    <div class="lista">
+      <h2>Produto</h2>
+      <ul>
+        <li><a href="#">Kits GreenBox</a></li>
+        <li><a href="#">Como funcionam</a></li>
+        <li><a href="#">Planos</a></li>
+        <li><a href="#">App mobile</a></li>
+      </ul>
+    </div>
+   </div>
+    </div>
+  <div class="footer-column">
+  <div class="lista">
+      <h2>Comunidade</h2>
+      <ul>
+        <li><a href="#">Fórum</a></li>
+        <li><a href="#">Receitas</a></li>
+        <li><a href="#">Dicas de cultivo</a></li>
+        <li><a href="#">Eventos</a></li>
+      </ul>
+    </div>
+   </div>
+   
+   <div class="footer-column">
+  <div class="lista">
+      <h2>Suporte</h2>
+      <ul>
+        <li><a href="#">Central de ajuda</a></li>
+        <li><a href="#">Tutoriais</a></li>
+        <li><a href="#">Garantia</a></li>
+        <li><a href="#">Contatos</a></li>
+      </ul>
+    </div>
+   </div>
+   
+   <div class="footer-column">
+  <div class="lista">
+      <h2>Empresa</h2>
+      <ul>
+        <li><a href="#">Sobre nós</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Imprensa</a></li>
+        <li><a href="#">Investidores</a></li>
+      </ul>
+    </div>
+   </div>
+   
+	 </div>
+  <hr>
+
+  <div style="display: flex; height: 6vh; align-items: center;"> 
+    <p>© 2024 GreenBox. Todos os direitos reservados.</p>
+    <div style="display: flex;height: 6vh; align-items: center; width: 100%; justify-content: end;">
+      <p>Política de Privacidade</p>
+      <p>Termos de Uso</p>
+      <p>Cookies</p>
+    </div>
+  </div>
+</footer>

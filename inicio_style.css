@@ -1,0 +1,1238 @@
+*
+{
+    padding: 0;
+    margin: 0;    
+    font-family: 'Open Sans', sans-serif;
+}
+
+#cabecalho
+{
+    background-color: white;
+    position: fixed;
+    display: flex;
+    width: 100%;
+    height: 10vh;
+    align-items: center;
+    border-bottom: 0.3vh solid rgb(204, 204, 204);
+}
+
+#GreenBox
+{
+    color: rgb(0, 0, 41);
+    margin-left: 1vw;
+    font-size: 2vw;
+}
+
+#cabecalho img
+{
+    margin-left: 5vw;
+    height: auto;
+    width: 2.5vw;
+}
+
+nav
+{
+    color: rgb(97, 97, 97);
+    display: flex;
+    width: 40vw;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 16vw;
+}
+
+nav a
+{
+    color: rgb(97, 97, 97);
+    text-decoration: none;
+    font-size: 1.1vw;
+    transition: 0.2s;
+}
+
+nav p
+{
+    font-size: 1vw;
+}
+
+nav a:hover
+{
+    font-size: 1.2vw;
+    color: #239953;
+}
+
+#botaoNav
+{
+    color: white;
+    font-size: 1.2vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 5vh;
+    width: 10vw;
+    background-color: #239953;
+    border-radius: 999px;
+    margin-left: 9vw;
+    transition: 0.2s;
+}
+
+#botaoNav:hover
+{
+    background-color: #238046;
+}
+
+
+/*FIM DO CABEÇALHO*/
+
+
+
+
+
+
+
+#container
+{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to top, rgb(207, 255, 228), rgb(239, 255, 239))
+}
+
+#bloco1
+{
+    width: 40vw;
+    margin-top: 16vw;
+    margin-left: 6vw
+}
+
+#bloco1 h1
+{
+    line-height: 4vw;
+    font-size: 4vw;
+}
+
+#txt_bloco1
+{
+    color: rgb(75, 75, 75);
+    margin-top: 4vh;
+    font-size: 1.3vw;
+}
+
+#botao1
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:#22ad58;
+    width: 17vw;
+    height: 10vh;
+    border-radius: 999px;
+    font-size: 1.5vw;
+    color: white;
+    margin-top: 5vh;
+    transition: 0.2s;
+}
+
+#botao1:hover
+{
+    width: 18vw;
+    height: 11vh;
+    background-color: #238046;
+}
+
+#botao2
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 17vw;
+    height: 10vh;
+    border-radius: 999px;
+    border: 2px solid #22ad58;
+    font-size: 1.5vw;
+    color: #22ad58;
+    margin-top: 5vh;
+    margin-left: 4vw;
+    transition: 0.2s;
+}
+
+#botao2:hover
+{
+    width: 18vw;
+    height: 11vh;
+    background-color: #22ad58;
+    color: white;
+}
+
+
+#bloco2
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    width: 40vw;
+    height: 80vh;
+    border-radius: 2vw;
+    margin-top: 15vh;
+    margin-left: 8vw;
+}
+
+#bloco2 h1
+{
+    text-align: center;
+    font-size: 2vw;
+    margin-top: 4vh;
+}
+
+#fundoDemo
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #2dc86c;
+    width: 25vw;
+    height: 30vh;
+    border-radius: 2vw;
+    border: 1.5vw solid #72e49f;
+    margin-top: 4vh;
+    margin-bottom: 5vh;
+}
+
+#fundoDemo p
+{
+    color: white;
+    font-size: 3vw;
+}
+
+.mostrarDados
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 30vw;
+    height: 7vh;
+    background-color: rgb(241, 241, 241);
+    margin-bottom: 3vh;
+    border-radius: 1vw;
+}
+
+.mostrarDados p
+{
+    font-size: 1vw;
+    margin-left: 2vw;
+}
+
+.mostrarDados h3
+{
+    margin-left: 1vw;
+}
+
+#barra1
+{
+    background-color: rgb(212, 212, 212);
+    width: 8vw;
+    height: 3vh;
+    border-radius: 999px;
+}
+
+#carregada1
+{
+    width: 0%;
+    height: 100%;
+    background-color: rgb(72, 173, 58);
+    border-radius: 999px;
+    transition: 0.8s;
+}
+
+
+#barra2
+{
+    background-color: rgb(212, 212, 212);
+    width: 8vw;
+    height: 3vh;
+    border-radius: 999px;
+}
+
+#carregada2
+{
+    width: 0%;
+    height: 100%;
+    background-color: rgb(72, 173, 58);
+    border-radius: 999px;
+    transition: 0.8s;
+}
+
+#porcentagem1
+{
+    font-size: 1vw;
+}
+
+#porcentagem2
+{
+    font-size: 1vw;
+}
+
+#temperatura
+{
+    font-size: 1vw;
+}
+
+#titulo
+{
+    font-size: 2vw;
+    text-align: center;
+    margin-top: 10vh;
+}
+
+#subtitulo
+{
+    margin-top: 4vh;
+    color: rgb(73, 73, 73);
+    font-size: 1.2vw;
+    text-align: center;
+    margin-bottom: 10vh;
+}
+
+
+#problemas
+{
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    margin-bottom: 20vh;
+}
+
+.containerProblemas
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(247, 247, 247);
+    border-radius: 2vw;
+    width: 20vw;
+    height: 30vh;
+    transition: 0.1s;
+}
+
+.containerProblemas:hover
+{
+    width: 21vw;
+    height: 32vh;
+}
+
+#planosAssinatura
+{
+  font-size: 2vw; margin-top: 5vh;text-align: center;
+}
+
+.circuloProblemas
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    width: 4vw;
+    height: 4vw;
+    border-radius: 100%;
+    margin-top: 2vh;
+    box-shadow: 1px 1px 7px;
+}
+
+.iconesProblemas
+{
+    width: 3vw;
+}
+
+.problema
+{
+    margin-top: 3vh;
+    font-size: 1.5vw;
+    font-weight: 900;
+}
+
+.txtProblema
+{
+    font-size: 1vw;
+    text-align: center;
+    margin-top: 2vh;
+}
+
+.fundoCinza
+{
+    width: 100%;
+    background-color: rgb(247, 247, 247);
+}
+
+#fundoCinza h1
+{
+    font-size: 2vw;
+    margin-top: 10vh;
+}
+
+#solucao
+{
+    color: rgb(48, 48, 48);
+    text-align: center;
+    font-size: 1.2vw;
+    margin-top: 3vh;
+}
+
+.iconesSolucoes
+{
+    width: 4vw;
+    height: 4vw;
+    background-color: white;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 1px 1px 8px;
+}
+
+.fotoIcone
+{
+    width: 3vw;
+    height: 3vw;
+}
+
+.solucoes
+{
+    font-size: 1.5vw;
+    font-weight: 600;
+}
+
+.txtSolucoes
+{
+    margin-top: 2vh;
+    color: rgb(71, 71, 71);
+    font-size: 1vw;
+}
+
+#fundoExemplo
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 2vw;
+    background-color: white;
+    width: 40vw;
+    height: 85vh;
+    margin-left: 5vw;
+    margin-top: 5vh;
+    margin-bottom: 5vh;
+    box-shadow: 1px 1px 10px;
+}
+
+#fundoVerde
+{
+    border-radius: 1vw;
+    background-color: #c6ffdc;
+    width: 35vw;
+    height: 45vh;
+    margin-top: 5vh;
+}
+
+.quadradoPlantas
+{
+    background-color: white;
+    width: 15vw;
+    height: 14vh;
+    border-radius: 0.5vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.nomePlantas
+{
+    margin-top: 1vh;
+    font-size: 0.8vw;
+    font-weight: 900;
+    color: rgb(73, 73, 73);
+}
+
+#fundo1
+{
+    display: flex;
+    align-items: center;
+    width: 35vw;
+    height: 7vh;
+    background-color: #e2ffed;
+    border: #71c792 1px solid;
+    border-radius: 15px;
+    margin-top: 5vh;
+}
+
+#fundo1 p 
+{
+    color: #178a43;
+    font-size: 1vw;
+    margin-left: 1vw;
+}
+
+
+#fundo2
+{
+    display: flex;
+    align-items: center;
+    width: 35vw;
+    height: 7vh;
+    background-color: #e7f1ff;
+    border: #7196c7 1px solid;
+    border-radius: 15px;
+    margin-top: 2vh;
+}
+
+#fundo2 p 
+{
+    color: #17368a;
+    font-size: 1vw;
+    margin-left: 1vw;
+}
+
+
+
+#fundo3
+{
+    display: flex;
+    align-items: center;
+    width: 35vw;
+    height: 7vh;
+    background-color: #fff6e1;
+    border: #8d7a25 1px solid;
+    border-radius: 15px;
+    margin-top: 2vh;
+}
+
+#fundo3 p 
+{
+    color: #72680e;
+    font-size: 1vw;
+    margin-left: 1vw;
+}
+
+
+.cartao
+{
+    width: 30vw;
+    height: 90vh;
+    background-color: rgb(247, 247, 247);
+    box-shadow: 1px 1px 10px;
+    border-radius: 20px;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#maisVendido
+{
+    border: #38da76 4px solid;
+    width: 30vw;
+    height: 90vh;
+    background-color: rgb(247, 247, 247);
+    box-shadow: 1px 1px 10px;
+    border-radius: 20px;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 10vh;
+}
+
+#fundoStarter
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 5vh;
+    width: 25vw;height: 25vh;
+    background-color: #2dc86c;
+    border-radius: 20px;
+}
+
+#bolaVerde
+{
+    width: 3vw;
+    height: 3vw;
+    border-radius: 999px;
+    border: #38da76 solid 1.5vw;
+    background-color: white;
+    margin-top: 3vh;
+}
+
+#fundoStarter p 
+{
+    margin-top: 2vh;
+    color: white;
+    font-size: 2vw;
+    font-weight: 900;
+}
+
+#iconeMaisVendido
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 10vw;
+    height: 5vh;
+    background-color: #2dc86c;
+    color: white;
+    font-size: 1vw;
+    border-radius: 999px;
+    margin-top: 2vh;
+}
+
+#fundoPro
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2vh;
+    width: 25vw;height: 25vh;
+    background-color: #7768ff;
+    border-radius: 20px;
+}
+
+#bolaAzul
+{
+    width: 3vw;
+    height: 3vw;
+    border-radius: 999px;
+    border: #8a8cff solid 1.5vw;
+    background-color: white;
+    margin-top: 3vh;
+}
+
+#fundoPro p
+{
+    margin-top: 2vh;
+    color: white;
+    font-size: 2vw;
+    font-weight: 900;
+}
+
+#fundoFamily
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2vh;
+    width: 25vw;height: 25vh;
+    background-color: #a84ddd;
+    border-radius: 20px;
+}
+
+#fundoFamily p
+{
+    margin-top: 2vh;
+    color: white;
+    font-size: 2vw;
+    font-weight: 900;
+}
+
+#bolaRoxa
+{
+    width: 3vw;
+    height: 3vw;
+    border-radius: 999px;
+    border: #da8aff solid 1.5vw;
+    background-color: white;
+    margin-top: 3vh;
+}
+
+.preco
+{
+    font-size: 3vw;
+    font-weight: 900;
+    margin-top: 4vh;
+}
+
+.pagamentoUnico
+{
+    font-size: 1vw;
+    color: rgb(83, 83, 83);
+}
+
+.vantagem
+{
+    width: 100%;
+}
+
+.vantagem p
+{
+    font-size: 1vw;
+}
+
+.comprarAgora
+{
+    width: 23vw;
+    height: 6vh;
+    margin-top: 3vh;
+    border: #22ad58 3px solid;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #22ad58;
+    font-size: 1.4vw;
+    transition: 0.2s;
+}
+
+.comprarAgora:hover
+{
+    background-color: #22ad58;
+    color: white;
+}
+
+.comprarAgora2
+{
+    width: 23vw;
+    height: 6vh;
+    background-color: #22ad58;
+    margin-top: 3vh;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.4vw;
+    transition: 0.2s;
+}
+
+.comprarAgora2:hover
+{
+    background-color: #2a804b;
+}
+
+.cartaoAssinaturaBas
+{
+    width: 30vw;
+    height: 70vh;
+    background-color: rgb(247, 247, 247);
+    box-shadow: 1px 1px 10px;
+    border-radius: 20px;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 4px solid rgb(161, 161, 161);
+}
+
+.tipo
+{
+    font-size: 2vw;
+    font-weight: 900;
+    margin-top: 5vh;
+}
+.descricao
+{
+    margin-top: 1vh;
+    font-size: 1vw;
+    color: rgb(104, 104, 104);
+}
+
+.precoA
+{
+    font-size: 2.5vw;
+    font-weight: 900;
+}
+
+.Pmes
+{
+    font-size: 1vw;
+    color: rgb(100, 100, 100);
+}
+
+.topicoVerde
+{
+    margin-left: 1vw;
+    width: 0.7vw;
+    height: 0.7vw;
+    background-color: #2dc86c;
+    border-radius: 999px;
+    margin-right: 0.7vw;
+}
+
+.cartaoAssinaturaPre
+{
+    width: 30vw;
+    height: 70vh;
+    background-color: rgb(247, 247, 247);
+    box-shadow: 1px 1px 10px;
+    border-radius: 20px;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 4px solid rgb(58, 204, 70);   
+}
+
+.cartaoAssinaturaFam
+{
+    width: 30vw;
+    height: 70vh;
+    background-color: rgb(247, 247, 247);
+    box-shadow: 1px 1px 10px;
+    border-radius: 20px;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 4px solid rgb(200, 82, 255);
+    margin-bottom: 5vh;
+}
+
+.retangulo
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 25vw;
+    height: 35vh;
+    background-color: white;
+    border-radius: 15px;
+    margin-right: 2vw;
+    box-shadow: 2px 5px 10px;
+    margin-top: 15vh;
+    margin-bottom: 5vh
+}
+
+.circuloIcones
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3vh;
+    width: 4vw;
+    height: 4vw;
+    border-radius: 999px;
+    background-color: rgb(238, 238, 238);
+}
+
+.retanguloTitulo
+{
+    margin-top: 4vh;
+    font-size: 1.4vw;
+    font-weight: 900;
+}
+
+.retanguloSubtitulo
+{
+    margin-top: 4vh;
+    text-align: center;
+    font-size: 1vw;
+    color: rgb(73, 73, 73);
+}
+
+.iconesAssinatura
+{
+    width: 3vw;
+    height: 3vw;
+}
+
+
+
+#comunidadeGreenBox
+{
+  text-align: center; font-size: 2vw; margin-top: 10vh;
+}
+
+
+
+
+
+/*     A PARTIR DAQUI CHAT GPT      */
+
+/* Layout principal */
+.comunidade-container {
+  display: flex;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+}
+
+/* Feed de postagens */
+.feed {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.post {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #4caf50;
+  color: #fff;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.username {
+  font-weight: bold;
+}
+
+.time {
+  color: #777;
+  font-size: 14px;
+}
+
+.post p {
+  margin: 10px 0;
+}
+
+.post-image {
+  background: #9fe285;
+  border-radius: 8px;
+  height: 200px;
+  margin: 10px 0;
+}
+
+.post-footer {
+  display: flex;
+  gap: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Sidebar */
+.sidebar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.card p {
+  margin-left: 0.3vw;
+  font-size: 14px;
+}
+
+.dica {
+  background: #f1f8e9;
+  border-left: 4px solid #4caf50;
+}
+
+.modelo-negocio {
+  max-width: 1200px;
+  margin: 60px auto;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.modelo-negocio h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.modelo-negocio p {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.cards-linha {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.card-negocio {
+  flex: 1;
+  min-width: 220px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.card-negocio h3 {
+  margin-bottom: 8px;
+}
+
+.card-negocio p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.card-negocio strong {
+  font-size: 18px;
+  color: #111;
+}
+
+/* Cores dos cards */
+.card-negocio.verde {
+  background: #e8f8ec;
+  border: 1px solid #c6eccd;
+}
+.card-negocio.azul {
+  background: #eef5ff;
+  border: 1px solid #d0dfff;
+}
+.card-negocio.roxo {
+  background: #faf0ff;
+  border: 1px solid #e0cfff;
+}
+.card-negocio.laranja {
+  background: #fff6ec;
+  border: 1px solid #ffd9b3;
+}
+
+/* Cards informativos */
+.card-info {
+  flex: 1;
+  min-width: 350px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.card-info h3 {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.card-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.card-info li {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #333;
+  position: relative;
+  padding-left: 18px;
+}
+
+.card-info li::before {
+  content: "•";
+  color: #4caf50;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+/* Faixa Mercado em Expansão */
+.mercado-expansao {
+  max-width: 1200px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.expansao-card {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  background: #16a34a;
+  color: #fff;
+  border-radius: 12px;
+  padding: 30px 20px;
+  flex-wrap: wrap;
+}
+
+.expansao-card h3 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.expansao-card p {
+  font-size: 14px;
+}
+
+.footer {
+  padding: 2vw;
+  background-color: #0b1736;
+  width: 100%;
+  height: auto;
+  
+}
+
+.footer img
+{
+  width: 2.5vw;
+  height: auto;
+}
+
+.footer h1
+{
+    color: rgb(255, 255, 255);
+    margin-left: 1vw;
+    font-size: 2vw;
+}
+
+.footer p
+{
+  margin: 2vw;
+  font-size: 0.8vw;
+  color: #9b9b9b;
+}
+
+#Fim{
+	display: flex;
+		color: white;
+    text-align: left;
+    font-size: 1.2vw;
+    margin-top: 3vh;
+	
+}
+
+#retanguloD
+{
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    width: 25vw;
+    height: 35vh;
+	
+
+}
+
+#circuloIconesD
+{  display: flex;
+    flex-direction: column;
+    align-items: left;
+    width: 25vw;
+height: 35vh;}
+
+.txt_rodape
+{
+    color: white;
+    font-size: vh;
+	text-align: left;
+}
+
+.Contatos{
+	flex-direction: column;
+	gap: 2px;
+	
+	
+}
+
+.linha-contato {
+  display: flex;
+  align-items: center;
+  gap: 0.5vw;
+  margin-top: 1vh;
+}
+
+.linha-contato img {
+  width: 2vw;
+  height: auto;
+}
+#linhas{
+	flex-direction: row;
+	align-items: flex-start;
+gap: 2px;}
+
+
+.lista {
+	flex: start;
+  text-align: center;
+  gap: 5vw;                  
+  margin-top: 3vh;
+  flex-wrap: wrap; 
+}
+
+.lista h2 {
+  color: white;
+  margin-bottom: 1vh;
+}
+
+.lista ul {
+  list-style: none;
+  padding: 0;
+}
+
+.lista li {
+  margin: 0.5vh 0;
+}
+
+.lista a {
+  font-size: 1.2vw;
+  color: #9b9b9b;
+  text-decoration: none;
+}
+
+.lista a:hover {
+  color: #20b95d;
+}
+
+.footer-info {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2vw;
+  margin-top: 2vh;
+}
+
+
+.footer-info{
+  flex: 1;        
+  min-width: 150px; 
+}
+
+.footer-column {
+  flex: 1 1 20%; 
+  min-width: 100px; 
+  
+}
+
+.footer-column h2 {
+  font-size: 1.2vw;
+  margin-bottom: 1vh;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 0.8vh;
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #555;
+  transition: 0.2s;
+}
+
+.footer-column ul li a:hover {
+  color: #22ad58;
+}
